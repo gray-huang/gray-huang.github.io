@@ -10,6 +10,8 @@ redirect_from:
 {% include base_path %}
 SELECTED AWARDS, GRANTS, AND FELLOWSHIPS
 ----------
+Fall 2026: Winner of the Claudia Gorbman Graduate Student Writing Award, Sound and Music Studies SIG, The Society for Cinema and Media Studies (SCMS).
+
 2022-2026: Graduate Teaching Assistantship, Department of Comparative Literature, Binghamton University. (Full Scholarship and Tuition Waiver)
 
 Summer 2026: New York State/GSEU Professional Development Award.
