@@ -17,7 +17,7 @@ REFEREED PUBLICATIONS
 2026:	“Hearing <i>Qieer</i> Voices: Androgynous Vocal Timbre, Sonic Resistance, and Queer Breath” <i>Journal of Interdisciplinary Voice Studies</i>. vol. 11, no. 2 (2026). (forthcoming)
 
 2025: “‘I can’t see myself, even with my eyes closed, but I can see you’: 
-Queer Listening and Fluid Aesthetics in <i>Blue Gate Crossing” Queer Studies in Media & Popular Culture</i>, vol. 10, no. 2&3 (2025): 153-166. [paper link](https://doi.org/10.1386/qsmpc_00153_1)
+Queer Listening and Fluid Aesthetics in <i>Blue Gate Crossing” Queer Studies in Media & Popular Culture</i>, vol. 10, no. 2&3 (2025): 153-166. <a href="https://doi.org/10.1386/qsmpc_00153_1" style="color: #2046ea;">paper link</a>
 
 <figure>
     <img src="https://gray-huang.github.io/images/pub.jpg" alt="Trulli" style="width:40%" class="centered-image">
