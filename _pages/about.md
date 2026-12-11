@@ -11,9 +11,10 @@ body_class: "home-page-yellow"
 <div class="bio-container">
     <div class="bio-text">
         <h1>GRAY HUANG</h1>
-        <p>Gray Lianghui Huang (Cantonese: Gray Wong Leung-fai) is a transdisciplinary artist-scholar based in upstate New York. He is currently a PhD candidate in Comparative Literature at Binghamton University, State University of New York (SUNY) <a href="https://www.binghamton.edu/news/story/6597/from-television-to-binghamton-phd-student-sang-on-chinese-competition-show" style="color: #2046ea;">Feature Story</a>. His research explores queer cinema & TV, queer Asian literary & cultural studies, sound & voice studies, popular culture & music, performance studies, and queer digital humanities. His scholarly work has appeared or is forthcoming in <i>Queer Studies in Media & Popular Culture</i>, the <i>Journal of Interdisciplinary Voice Studies</i>, and  <i>Music, Sound, and the Moving Image</i>. </p>
+        <p>Gray Lianghui Huang (Cantonese: Gray Wong Leung-fai) is a transdisciplinary artist-scholar based in upstate New York. He is currently a PhD candidate in Comparative Literature at Binghamton University, State University of New York (SUNY) <a href="https://www.binghamton.edu/news/story/6597/from-television-to-binghamton-phd-student-sang-on-chinese-competition-show" style="color: #2046ea !important;">(Feature Story)</a> His research explores queer cinema & TV, queer Asian literary & cultural studies, sound & voice studies, popular culture & music, performance studies, and queer digital humanities. His scholarly work has appeared or is forthcoming in <i>Queer Studies in Media & Popular Culture</i>, the <i>Journal of Interdisciplinary Voice Studies</i>, and  <i>Music, Sound, and the Moving Image</i>. </p>
 
         <p>He is also a jazz vocalist and multilingual singer-songwriter (Cantonese, Mandarin, English, and French). As a reality TV talent show winner and finalist, he has performed in major Chinese TV singing shows <i>Come Sing With Me III</i> and <i>The Coming One II</i>. His performances span across New York, Hong Kong SAR, mainland China, and Vietnam. </p>
+        
         <h2>📺TV & MUSIC PERFORMANCE:</h2>
 
         <h3>🎤(WINNER) He performed with Hong Kong Diva Karen Mok in <em>Come Sing With Me III</em>:</h3>
